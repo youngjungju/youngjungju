@@ -253,9 +253,24 @@
       "alive": true,
       "level": 6,
       "mon": 917
+    },
+    "youngjungju/showreel-en": {
+      "exp": 250,
+      "caught": true,
+      "species": 32,
+      "stars": 0,
+      "commits": 1,
+      "merges": 0,
+      "alive": true,
+      "level": 7,
+      "mon": 32
     }
   },
   "dex": {
+    "32": {
+      "seen": true,
+      "caught": true
+    },
     "43": {
       "seen": true,
       "caught": true
@@ -364,7 +379,7 @@
   "trainer": {
     "grassExp": 14350
   },
-  "updatedAt": "2026-12-12",
+  "updatedAt": "2026-12-13",
   "exp": {
     "commitOwn": 250,
     "commitExternal": 600,

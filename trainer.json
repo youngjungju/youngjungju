@@ -264,6 +264,17 @@
       "alive": true,
       "level": 7,
       "mon": 32
+    },
+    "youngjungju/claude-tutoring": {
+      "exp": 0,
+      "caught": true,
+      "species": 436,
+      "stars": 0,
+      "commits": 0,
+      "merges": 0,
+      "alive": true,
+      "level": 1,
+      "mon": 436
     }
   },
   "dex": {
@@ -300,6 +311,10 @@
       "caught": false
     },
     "396": {
+      "seen": true,
+      "caught": true
+    },
+    "436": {
       "seen": true,
       "caught": true
     },
@@ -377,9 +392,9 @@
     }
   },
   "trainer": {
-    "grassExp": 14300
+    "grassExp": 14400
   },
-  "updatedAt": "2026-12-31",
+  "updatedAt": "2027-01-01",
   "exp": {
     "commitOwn": 250,
     "commitExternal": 600,
